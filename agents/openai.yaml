@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeXtidote LaTeX Cycle"
+  short_description: "Lint and auto-fix LaTeX with TeXtidote workflow"
+  default_prompt: "Use $textidote-latex-cycle to lint data/*.tex, apply low-risk fixes, and report before/after warnings."
